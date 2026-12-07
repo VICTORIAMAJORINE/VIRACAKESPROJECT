@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="cake logo.jpg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order/Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!---developed by ADONGO VICTORIA MAJORINE/ 2026-B071-22611-->
+<body>
+
+    <header>
+    <div class="logo">
+        <img src="cake logo.jpg" alt="Vira Cakes logo" width="150">
+        <span >VIRA CAKES</span>
+    </div>
+        </div>
+        <nav>
+            <ul class="links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">Our Story</a></li>
+                <li><a href="contact.html" class="active">Order/Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <p id="greet"></p> 
+        <h2>Order Your Cake</h2>
+        <p>Please reach out a few days ahead for custom or event cakes when possible.</p>
+        <p>send us a message and we will reply quickly.</p>
+        <form action="https://formspree.io/f/xppdvjgl" method="post" onsubmit="thankYou()"  >
+            <label for="name">your name</label>
+                <input type="text" id="name" name="name" required placeholder="Nakato Victoria">
+            <label for="phone">phone/Whatsapp</label>
+                <input type="tel" id="phone" name="phone" required placeholder="+256 742 014 591">
+            <label for="cake">Which Cake?</label>
+                <select name="cake" id="cake">
+                    <option value="chocolate-dream">Chocolate Dream -60,000</option>
+                    <option value="vanilla-cake">Vanilla Cake -55,000</option>
+                    <option value="wedding-cake">Wedding Cake -850,000</option>
+                    <option value="anniversary-cake">Anniversary Cake -200,000</option>
+                    <option value="introduction-cake">introduction Cake -1.5M</option>
+                    <option value="blackforest-cake">BlackForest Cake -150,000</option>
+                    <option value="custom-cake">Custom Cake</option>
+                </select>
+            <label for="message">Your Message / delivery date</label>
+                    <textarea name="message" id="message" rows="4" required placeholder="I want a birthday cake for friday..."></textarea>
+                    <button type="submit" class="btn">Send Order</button>
+            
+        </form>
+        <section>
+            <h2>Find Us</h2>
+            <ul>
+        <li><strong>Phone / WhatsApp:</strong> <a href="tel:+256742014591">+256 742 014 591</a></li>
+        <li><strong>Location:</strong> Easy View Plaza, Kibuye</li>
+        <li>Kampala, Uganda</li>
+        <li><strong>Hours:</strong> Mon-Sat, 8:00 AM - 9:00 PM</li>
+            </ul>
+            
+        </section>
+    </main>
+    <footer><p><a href="index.html">Back Home</a></p>
+        <p>designed by Adongo Victoria Majorine | Regno: 2026-B071-22611 ,Junoir wed developer at Majo digital studio</p>
+    </footer>
+    <script src="script.js"></script>
+    
+</body>
+</html>
